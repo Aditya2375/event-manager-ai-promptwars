@@ -1,0 +1,32 @@
+:root{--bg:#0f1220;--card:#181c30;--ink:#eef0fa;--mut:#9aa2c7;--a:#7c8cff;--ok:#3ddc97;--warn:#ffb84d;--bad:#ff6b6b}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header,main,footer{max-width:900px;margin:0 auto;padding:16px}
+h1{margin:12px 0 4px;font-size:28px}
+header p{color:var(--mut);margin:0}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;background:var(--card);padding:16px;border-radius:12px}
+label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:4px}
+input,select{padding:9px;border-radius:8px;border:1px solid #2c3254;background:#0f1220;color:var(--ink);font-size:15px}
+button{padding:10px 14px;border:0;border-radius:8px;background:var(--a);color:#0b0d1a;font-weight:600;cursor:pointer;font-size:15px}
+form button{align-self:end}
+.tabs{display:flex;gap:8px;margin:18px 0 8px}
+.tabs button{background:#232846;color:var(--ink)}
+.tabs button.on{background:var(--a);color:#0b0d1a}
+h2{margin:22px 0 8px;font-size:18px}
+.card{background:var(--card);border-radius:10px;padding:10px 14px;margin:6px 0;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.card .l{flex:1}.card small{color:var(--mut);display:block}
+.pill{font-size:12px;padding:2px 8px;border-radius:99px;background:#232846;color:var(--mut);white-space:nowrap}
+.pill.high{background:#3a1d28;color:var(--bad)}.pill.med{background:#3a3220;color:var(--warn)}.pill.low{background:#17332b;color:var(--ok)}
+.bar{height:8px;border-radius:4px;background:#232846;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--a)}
+.logline{padding:8px 12px;margin:6px 0;border-left:4px solid var(--a);background:var(--card);border-radius:0 8px 8px 0}
+.logline.W{border-color:var(--ok)}.logline.D{border-color:var(--bad)}
+.logline b{margin-right:6px}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.sum div{background:var(--card);padding:10px 12px;border-radius:10px}
+.sum span{display:block;color:var(--mut);font-size:12px}
+.sum b{font-size:18px}
+.note{background:#3a3220;color:#ffd9a0;padding:10px 14px;border-radius:10px;margin:8px 0}
+.actions{margin:18px 0}
+footer{color:var(--mut);font-size:12px}
+input[type=checkbox]{width:18px;height:18px;margin-top:3px}
